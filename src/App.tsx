@@ -1,9 +1,11 @@
 import { Navbar } from './components/Navbar';
 import { HeroSection } from './components/HeroSection';
+import { SegmentsBar } from './components/SegmentsBar';
 import { ProblemsSection } from './components/ProblemsSection';
 import { HowItWorksSection } from './components/HowItWorksSection';
-import { BenefitsSection } from './components/BenefitsSection';
 import { DemoSection } from './components/DemoSection';
+import { BenefitsSection } from './components/BenefitsSection';
+import { FaqSection } from './components/FaqSection';
 import { CtaSection } from './components/CtaSection';
 import { Footer } from './components/Footer';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
@@ -14,10 +16,12 @@ export function App() {
       <Navbar />
       <main className="flex-grow">
         <HeroSection />
+        <SegmentsBar />
         <ProblemsSection />
         <HowItWorksSection />
-        <BenefitsSection />
         <DemoSection />
+        <BenefitsSection />
+        <FaqSection />
         <CtaSection />
       </main>
       <Footer />
